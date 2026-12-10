@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LA LISTA | Fútbol 5</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #101b18;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+header {
+  background: #173d2b;
+  padding: 25px 20px;
+  text-align: center;
+  border-bottom: 3px solid #43cf78;
+}
+header h1 { margin: 0; font-size: 32px; letter-spacing: 3px; }
+header p { color: #b8d7c2; margin-bottom: 0; }
+main { max-width: 650px; margin: 25px auto; padding: 15px; }
+.card {
+  background: #1b2b25;
+  padding: 20px;
+  border-radius: 14px;
+  margin-bottom: 18px;
+}
+h2 { margin-top: 0; color: #65e58f; }
+button {
+  background: #36c96d;
+  border: 0;
+  padding: 13px 20px;
+  border-radius: 9px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #102016;
+}
+input {
+  width: 100%;
+  padding: 13px;
+  border-radius: 8px;
+  border: 1px solid #456353;
+  background: #101b18;
+  color: white;
+  margin: 8px 0 15px;
+}
+.counter { font-size: 28px; font-weight: bold; }
+footer { text-align: center; padding: 25px; color: #91a99a; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>⚽ LA LISTA</h1>
+  <p>Los partidos se juegan. La lista se respeta.</p>
+</header>
+
+<main>
+  <section class="card">
+    <h2>PRÓXIMO PARTIDO</h2>
+    <p>Fútbol 5 · 10 jugadores</p>
+    <p>Fecha y horario a confirmar</p>
+    <div class="counter">0 / 10</div>
+    <p>Jugadores confirmados</p>
+  </section>
+
+  <section class="card">
+    <h2>ANOTATE AL PARTIDO</h2>
+    <label>Tu nombre</label>
+    <input id="nombre" placeholder="Ingresá tu nombre">
+    <label>Tu WhatsApp</label>
+    <input id="telefono" placeholder="Código de área y número">
+    <button onclick="alert('¡Próximamente podrás anotarte!')">
+      ANOTARME
+    </button>
+  </section>
+
+  <section class="card">
+    <h2>ESTADÍSTICAS</h2>
+    <p>⚽ Tabla de goleadores</p>
+    <p>🏃 Tabla de concurrencia</p>
+    <p>📋 Historial de partidos</p>
+    <p>Próximamente...</p>
+  </section>
+</main>
+
+<footer>LA LISTA · Fútbol 5</footer>
+
+</body>
+</html>
